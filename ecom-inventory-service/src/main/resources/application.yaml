@@ -1,0 +1,16 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:h2:mem:restclientinventorydb}
+    username: ${DB_USERNAME:sa}
+    password: ${DB_PASSWORD:sa123}
+  h2:
+    console:
+      enabled: true
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
